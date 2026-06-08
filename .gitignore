@@ -1,0 +1,67 @@
+# Config with API keys
+config.json
+
+# Database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.zip
+
+# Logs
+*.log
+*.json.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Standalone result files outside runs/
+backtest_*.csv
+screening_results_*.xlsx
+*.html
+
+# Explicitly track all run outputs (csv, png, pkl, md)
+!runs/
+!runs/**/
+!runs/**/*.csv
+!runs/**/*.png
+!runs/**/*.pkl
+!runs/**/*.md
+
+# Progress files
+.etl_progress.json
+*.progress.json
+
+# Feature cache
+.cache/
+*.parquet
+
+# Generated outputs
+picks_*.csv
+
+# Claude
+.claude/
+
+# Doc
+# doc/
+.env
+live/orders/
+alphakrx.egg-info/
+*.egg-info/
